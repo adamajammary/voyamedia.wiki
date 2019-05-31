@@ -1,4 +1,3 @@
-## Voya Media
 ### Media player that easily plays all your music, pictures and videos
 #### Copyright (C) 2012 Adam A. Jammary (Jammary Consulting)
 
